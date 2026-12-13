@@ -14,7 +14,7 @@
 
 ```bash
 pkg update -y && pkg install -y git python
-git clone https://github.com/CALZX-DEV/CALZX-Toolkit.git
+git clone https://github.com/CALZX-DEV/CALZX-Toolkit
 cd CALZX-Toolkit
 bash install.sh
 calzx
